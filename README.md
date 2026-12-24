@@ -10,6 +10,12 @@ A native PC recompilation project for **Valkyrie Profile (PlayStation, USA)**,
 built with [PSXRecomp](https://github.com/mstan/psxrecomp) and
 [recomp-ui](https://github.com/mstan/recomp-ui).
 
+![Gameplay](docs/preview.png)
+
+<p align="center">
+  <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" alt="Get it on RecompLauncher" height="48"></picture></a>
+</p>
+
 ## Features
 
 - Native Windows executable
