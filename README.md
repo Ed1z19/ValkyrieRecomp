@@ -13,7 +13,7 @@ built with [PSXRecomp](https://github.com/mstan/psxrecomp) and
 ![Gameplay](docs/preview.png)
 
 <p align="center">
-  <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" alt="Get it on RecompLauncher" height="48"></picture></a>
+  <a href="[https://recomplauncher.com](https://recomplauncher.com/game/valkyrierecomp)"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" alt="Get it on RecompLauncher" height="48"></picture></a>
 </p>
 
 ## Features
