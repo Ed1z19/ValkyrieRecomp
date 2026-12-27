@@ -30,12 +30,15 @@ out_dir = "disc"
 bin_name = "Valkyrie Profile (USA) (Disc 1).bin"
 cue_name = "Valkyrie Profile (USA) (Disc 1).cue"
 boot_exe = "SLUS_011.56"
-known_sizes = [730448880]
+# Second entry: PT-BR fan translation v0.9a by Unknown Master (disc 1, boots VP-BR.EXE).
+known_sizes = [730448880, 757402800]
 known_md5 = [
   "f579cb951587081019f91af9458d305b",
+  "3eb24e20f6917fedecdb331a8a4ba73c",
 ]
 known_sha1 = [
   "fa13cbde448a47fa87b6c7829df1c5e6215f5f66",
+  "9c6e99aa6f1f9f2727d77164fbd57ff3946d2270",
 ]
 known_crc32 = [
   "dd0422d5",
